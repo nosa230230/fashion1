@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المنتجات - Fashionify</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1 onclick="scrollToTop()">Fashionify</h1>
+        <nav>
+            <a href="index.html" class="nav-link">الرئيسية</a>
+            <a href="products.html" class="nav-link active">المنتجات</a>
+            <a href="about.html" class="nav-link">من نحن</a>
+            <a href="contact.html" class="nav-link">اتصل بنا</a>
+            <div id="cart-icon">🛒<span id="cart-count">0</span></div>
+        </nav>
+        <div class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <!-- Search and Filter -->
+    <div class="search-filter">
+        <div class="search-box">
+            <input type="text" id="search-input" placeholder="ابحث عن منتج...">
+            <i class="fas fa-search"></i>
+        </div>
+        <div class="filter-options">
+            <select id="category-filter">
+                <option value="all">جميع الفئات</option>
+                <option value="men">الرجالي</option>
+                <option value="women">الحريمي</option>
+                <option value="kids">الأطفال</option>
+            </select>
+            <select id="sort-select">
+                <option value="default">الترتيب الافتراضي</option>
+                <option value="price-low">السعر: من الأقل للأعلى</option>
+                <option value="price-high">السعر: من الأعلى للأقل</option>
+                <option value="name">الاسم: أبجدي</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <div class="products-container" id="products-container">
+            <!-- سيتم إضافة المنتجات هنا -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Fashionify</h3>
+                <p>متجرك المفضل للأزياء العصرية والأنيقة</p>
+            </div>
+            <div class="footer-section">
+                <h3>روابط سريعة</h3>
+                <a href="index.html">الرئيسية</a>
+                <a href="products.html">المنتجات</a>
+                <a href="about.html">من نحن</a>
+                <a href="contact.html">اتصل بنا</a>
+            </div>
+            <div class="footer-section">
+                <h3>وسائل التواصل</h3>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/1ABZezVgFd/" class="social-link facebook" target="_blank">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.instagram.com/ahmed_abo_ellail?igsh=MTM4d2t0MmxpNnJ1eg==" class="social-link instagram" target="_blank">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://wa.me/20106297099" class="social-link whatsapp" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">© 2025 Fashionify. جميع الحقوق محفوظة.</div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal">
+        <div class="cart-header">
+            <h3>🛍️ سلة المشتريات</h3>
+            <button class="close-cart">&times;</button>
+        </div>
+        <div id="cart-items"></div>
+        <div id="cart-summary">
+            <div class="summary-item">
+                <span>الإجمالي:</span>
+                <span id="total-price">0</span> جنيه
+            </div>
+            <div class="summary-item">
+                <span>الضريبة:</span>
+                <span id="tax-amount">0</span> جنيه
+            </div>
+            <div class="summary-item total">
+                <span>المبلغ الإجمالي:</span>
+                <span id="final-price">0</span> جنيه
+            </div>
+        </div>
+        <button id="checkout-btn">إتمام الشراء</button>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" onclick="scrollToTop()">↑</button>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/products.js"></script>
+</body>
+</html>
